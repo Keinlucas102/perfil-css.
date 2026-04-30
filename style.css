@@ -1,0 +1,33 @@
+:root{
+    --corprimaria:  #f16d21;
+    --corfundo: #a4d5e4;
+    --fontebase: Verdana, Geneva, Tahoma, sans-serif ;
+    --meio: center;
+    --corsegundaria:  #db4040;
+    --corterceira: #1000f5;
+}
+#fundo{
+    background-color: var(--corfundo);
+}
+
+#cabecalho{
+    text-align: var(--meio);
+    font-family: var(--fontebase);
+        color: var(--corprimaria);    
+
+}
+
+#rodape{
+    text-align: var(--meio);
+    font-family: var(--fontebase);
+    color: var(--corprimaria);    
+}
+
+.h51{
+    color: var(--corsegundaria);
+    font-family: var(--fontebase) ;
+}
+.h52{
+    color: var(--corterceira);
+    font-family: var(--fontebase);
+}
